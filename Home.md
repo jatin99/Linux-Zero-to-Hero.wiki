@@ -11,6 +11,8 @@ The Linux-Zero-to-Hero course is designed for **beginners who are new to the Lin
 
 I have tried to cover major Linux commands that you will use on your day to day perspectives and will also add one major project that you can do and put it in your resume!
 
+If you are using windows: Please install [GitBash](https://git-scm.com/downloads)
+
 ##  Course Structure
 ### [Day 1 - Basic Linux Commands](https://github.com/jatin99/Linux-Zero-to-Hero/tree/main/day1)
 Lesson 1: Basic Commands and Navigation
