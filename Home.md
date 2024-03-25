@@ -7,12 +7,13 @@
 Welcome to the Linux-Zero-to-Hero course! This wiki serves as a comprehensive guide to help you navigate through the course content and master the fundamentals of Linux.
 
 ##  Course Overview
-The Linux-Zero-to-Hero course is designed for beginners who are new to the Linux operating system. Whether you're a student, a professional, or an non it professional, this course will take you from zero to hero in Linux proficiency.
+The Linux-Zero-to-Hero course is designed for **beginners who are new to the Linux operating system**. Whether you're a student, a professional this course will take you from zero to hero in Linux proficiency.
+
+I have tried to cover major Linux commands that you will use on your day to day perspectives and will also add one major project that you can do and put it in your resume!
 
 ##  Course Structure
-### Day 1: Introduction to Linux
-Lesson 1: Getting Started with Linux
-Lesson 2: Basic Commands and Navigation
+### [Day 1 - Basic Linux Commands](https://github.com/jatin99/Linux-Zero-to-Hero/tree/main/day1)
+Lesson 1: Basic Commands and Navigation
 ### Day 2: File System Basics
 Lesson 3: File System Hierarchy
 Lesson 4: Users and Permissions
