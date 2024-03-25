@@ -1,6 +1,6 @@
 # Welcome to the Linux-Zero-to-Hero 
 
-
+![](https://github.com/jatin99/MediaContent/blob/main/Thumbnails/LinuxZeroToHero.png)
 ***
 
 ## Introduction
